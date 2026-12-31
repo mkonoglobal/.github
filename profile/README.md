@@ -21,6 +21,6 @@ Mkono Global is based in Downingtown, Pennsylvania, United States, and registere
 | | |
 |---|---|
 | **Website** | [mkonoglobal.com](https://mkonoglobal.com) |
-| **WhatsApp** | [+1 878 217 7151](https://wa.me/18782177151) |
+| **Send your request** | [Send your request in a minute](https://mkonoglobal.com), in your own words and language |
 | **Email** | [execute@mkonoglobal.com](mailto:execute@mkonoglobal.com) |
 | **Follow** | [LinkedIn](https://www.linkedin.com/company/mkonoglobal) · [Instagram](https://www.instagram.com/mkono.global/) · [Facebook](https://www.facebook.com/people/Mkono-Global/61596906000239/) · [TikTok](https://www.tiktok.com/@mkono.global) · [YouTube](https://www.youtube.com/@MkonoGlobal) |
